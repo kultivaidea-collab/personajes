@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<script type="module"
+src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+<title>Photopoint AR - Familia Cousiño</title>
+
+<style>
+
+body{
+
+margin:0;
+background:#111;
+font-family:Arial;
+color:white;
+text-align:center;
+
+}
+
+h1{
+
+margin-top:20px;
+
+}
+
+model-viewer{
+
+width:100vw;
+height:80vh;
+background:#222;
+
+}
+
+button{
+
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Photopoint AR</h1>
+
+<p>Escanea el espacio y coloca a la Familia Cousiño.</p>
+
+<model-viewer
+
+src="result.glb"
+
+ar
+
+ar-modes="scene-viewer webxr quick-look"
+
+camera-controls
+
+auto-rotate
+
+shadow-intensity="1"
+
+exposure="1"
+
+ios-src="result.glb">
+
+</model-viewer>
+
+<button onclick="alert('Ahora usa el botón de captura de tu cámara para tomar la fotografía.')">
+
+Tomar Fotografía
+
+</button>
+
+</body>
+
+</html>
